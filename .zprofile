@@ -1,7 +1,3 @@
-# The following lines were added by Docker Desktop to add commands to your PATH.
-export PATH="$PATH:/Users/sbl/.docker/bin"
-# End of Docker Desktop section.
-
 alias c='clear'
 alias d-m='docker-machine'
 alias d-c='docker-compose'
@@ -53,12 +49,14 @@ function zji() {
 export NOTES=$HOME/dev/notes
 
 # DEV PATH
+export PATH=~/.local/bin/:$PATH
 export EDITOR="hx"
 export VISUAL="hx"
 export DOTFILES=$DEV/.dotfiles
 export SYNC=$HOME/Sync/proxmox
 export DEV=$SYNC/dev
 export SUDO_EDITOR=$(which hx) 
+export PATH="$PATH:/Users/sbl/.docker/bin"
 
 # DOCKER
 export PATH="$PATH:/opt/homebrew/bin/docker"
@@ -113,7 +111,6 @@ setopt hist_expire_dups_first
 setopt hist_ignore_dups
 setopt hist_verify
 
-export PATH=~/.local/bin/:$PATH
 
 gitall() {
     git add .
