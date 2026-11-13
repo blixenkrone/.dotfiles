@@ -48,8 +48,11 @@ theme = Catppuccin Macchiato
 # theme = Black Metal (Khold)
 
 # FONT
-font-family = Iosevka Nerd Font Mono Bold
-font-feature = calt
+# font-family = Iosevka Nerd Font Mono Bold
+font-feature = -calt
+font-family = "Iosevka Nerd Font Mono"
+font-style = "Regular"
+font-style-italic = "Regular"
 
 # font-family = MesloLGS Nerd Font Mono
 # font-family = ZedMono Nerd Font Mono

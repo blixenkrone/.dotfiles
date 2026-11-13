@@ -1,0 +1,21 @@
+gui:
+  theme:
+    activeBorderColor:
+      - green
+      - bold
+  nerdFontsVersion: "3"
+
+git:
+  diffRenderers:
+    - command: delta --dark --paging=never
+  commit:
+    signOff: false
+
+keybinding:
+  universal:
+    quit: "q"
+    return: "<esc>"
+
+os:
+  edit: "hx"
+  open: "hx"
