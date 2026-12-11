@@ -198,6 +198,12 @@ brew "nss"
 brew "nvm"
 # Create, run, and share large language models (LLMs)
 brew "ollama"
+# The Odin Programming Language
+brew "odin"
+# Language server for the Odin programming language
+brew "ols"
+# Formatter for the Odin programming language
+brew "odinfmt"
 # Drop-in replacement for Terraform. Infrastructure as Code Tool
 brew "opentofu"
 # Display the PID number for a given process name
@@ -422,3 +428,5 @@ mas "Xcode", id: 497799835
 brew "can1357/tap/omp"
 # Go formatter that additionally inserts import statements
 brew "goimports"
+# ZenNotes command-line interface and terminal app for Markdown notes
+brew "zennotes/tap/zn"

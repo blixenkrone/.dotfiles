@@ -46,15 +46,28 @@ name = "go"
 roots = ["go.work", "go.mod"]
 auto-format = true
 language-servers = [ "gopls", "scls"]
-# golangci-lint-lsp removed from the chain: it invokes the wrapper, which runs
-# the full custom-gcl lint (~29s with nilaway over the whole repo) on every
-# didOpen/didSave. That saturates the CPU, starves gopls, and helix times out
-# hover/goto-def requests. Lint on demand: `./custom-gcl run ./...`, pre-commit, or CI.
-# formatter = { command = "goimports" }
 # formatter = { command = "gofumpt" }
-# `gopls` CLI only does gofmt-style formatting; it does NOT run the organize-imports
-# code action, so unused imports are never removed. `goimports` does both.
 formatter = { command = "goimports" }
+
+[language-server.roc]
+command = "roc"
+args = ["experimental-lsp"]
+
+[[language]]
+name = "roc"
+scope = "source.roc"
+# No tree-sitter grammar exists for the new Roc syntax (faldor20/tree-sitter-roc
+# targets the old one). Ruby's grammar parses `|args| { ... }` and `#` comments
+# well enough for highlighting; queries live in runtime/queries/roc/.
+grammar = "ruby"
+file-types = ["roc"]
+shebangs = ["roc"]
+comment-token = "#"
+# `roc fmt` emits tabs
+indent = { tab-width = 4, unit = "\t" }
+language-servers = ["roc"]
+formatter = { command = "roc", args = ["fmt", "--stdin"] }
+auto-format = true
 
 [[language]]
 name = "hcl"
@@ -168,3 +181,13 @@ name = "sql"
 # auto-format = true
 comment-token = "--"
 # language-servers = ["sqls"]
+
+[[language]]
+name = "odin"
+roots = ["ols.json"]
+language-servers = ["ols"]
+auto-format = true
+formatter = { command = "odinfmt" }
+
+[language-server.ols]
+command = "ols"

@@ -53,10 +53,10 @@ font-feature = -calt
 font-family = "Iosevka Nerd Font Mono"
 font-style = "Regular"
 font-style-italic = "Regular"
+font-size = 14
 
 # font-family = MesloLGS Nerd Font Mono
 # font-family = ZedMono Nerd Font Mono
-font-size = 14
 background-opacity = 0.95
 background-blur-radius = 30
 

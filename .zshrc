@@ -116,7 +116,6 @@ export EDITOR='hx'
 . ~/.ghprofile
 . ~/.zprofile
 
-# >>> corti-cli >>>
 if [ -f "$HOME/.corti/.env" ]; then
     . "$HOME/.corti/.env"
     while IFS= read -r corti_line; do
@@ -124,4 +123,3 @@ if [ -f "$HOME/.corti/.env" ]; then
     done < "$HOME/.corti/.env"
     unset corti_line
 fi
-# <<< corti-cli <<<
